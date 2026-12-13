@@ -4,9 +4,13 @@ name: harness-selftest
 # fails silently in every repo that calls it.
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   workflow-lint:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0

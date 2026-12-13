@@ -6,6 +6,9 @@ on:
     - cron: "37 5 * * 1"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   flag-kit:
     uses: WyattAu/flag-kit/.github/workflows/conformance.yml@main
