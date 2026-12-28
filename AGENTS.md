@@ -26,3 +26,11 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Conformance suite definition | `README.md` |
+| Repo rules and workflow | `AGENTS.md` |
+| CI workflows (conformance, self-test, docs, bitrot) | `.github/` |
+| Markdown lint rules | `.markdownlint.json` |
