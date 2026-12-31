@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   flag-kit:
-    uses: WyattAu/flag-kit/.github/workflows/conformance.yml@main
+    uses: WyattAu/flag-kit/.github/workflows/conformance.yml@6546650ad5d5de094aacb7c82b99a33bea1b0b86
   otelkit:
-    uses: WyattAu/otelkit/.github/workflows/conformance.yml@main
+    uses: WyattAu/otelkit/.github/workflows/conformance.yml@e572deb4181234ac38d5369ca683c7db5525e963
